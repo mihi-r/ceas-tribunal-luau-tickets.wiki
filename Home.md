@@ -77,7 +77,7 @@ If you ever want to see a list of your active branches, run:
 We will follow style conventions to establish consistency between our code base.
 
 ## HTML/CSS: 
-[HTML/CSS Googel Style Guide](https://google.github.io/styleguide/htmlcssguide.html#General_Formatting)
+[HTML/CSS Google Style Guide](https://google.github.io/styleguide/htmlcssguide.html#General_Formatting)
 
 For naming, we will use hypens. Example:
 `<p class="intro-info"></p>`
