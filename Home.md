@@ -72,3 +72,18 @@ Then, to delete your local branch, do the following:
 If you ever want to see a list of your active branches, run:
 
 `➜  git branch -a`
+
+# Style Conventions
+We will follow style conventions to establish consistency between our code base.
+
+## HTML/CSS: 
+[HTML/CSS Googel Style Guide](https://google.github.io/styleguide/htmlcssguide.html#General_Formatting)
+
+For naming, we will use hypens. Example:
+`<p class="intro-info"></p>`
+
+## JavaScript:
+[Airbnb Style Guide](https://github.com/airbnb/javascript)
+
+## PHP:
+[PSR](https://www.php-fig.org/psr/)
